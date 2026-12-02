@@ -14,3 +14,22 @@ A trilha de Filosofia foi elaborada a partir do capítulo de Ética fornecido. A
 Envie `index.html`, `styles.css`, `pedagogy.js`, `finance-extra.js`, `app.js` e `README.md` para a raiz do repositório. Em **Settings → Pages**, selecione **Deploy from a branch**, escolha a branch principal e a pasta `/ (root)`.
 
 Não há servidor ou etapa de build. As fontes usam Google Fonts, com fontes locais de reserva.
+
+
+## Geografia — regiões do Brasil
+
+Foi adicionada a trilha **Geografia — Conhecendo as regiões do Brasil**, com 21 episódios baseados no material escolar enviado:
+
+- **Capítulo 7 — Região Norte: Amazônia Viva**: aspectos gerais, clima equatorial, Floresta Amazônica, terra firme/várzea/igapó, bacias hidrográficas, evapotranspiração e economia.
+- **Capítulo 8 — Um retrato do Nordeste do Brasil**: estados, população, formação histórica, sub-regiões, Sertão, Agreste e Rio São Francisco.
+- **Capítulo 9 — Região Centro-Oeste: o coração do Brasil**: estados, Brasília, urbanização, Cerrado, Pantanal, bacias hidrográficas e agronegócio.
+
+Cada episódio apresenta explicação, exemplo, dica, pergunta de múltipla escolha e justificativa. A trilha utiliza o mesmo sistema de progresso, XP e revisão espaçada das demais disciplinas.
+
+### Arquivos do projeto
+
+Envie todos estes arquivos para a raiz do repositório:
+
+`index.html`, `styles.css`, `app.js`, `pedagogy.js`, `finance-extra.js`, `geography.js` e `README.md`.
+
+Não há etapa de build. O `geography.js` deve ser carregado depois de `app.js`, `pedagogy.js` e `finance-extra.js`, como já configurado no `index.html`.

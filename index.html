@@ -11,7 +11,7 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="Guflix início">GU<span>FLIX</span></a>
-    <nav class="course-nav" aria-label="Navegar pelas trilhas"><a href="#finance-review">Revisão de finanças</a><a href="#unidades">Saúde</a><a href="#finanzas">Finanças</a><a href="#english">Inglês · Capítulo 6</a><a href="#filosofia">Filosofia</a></nav>
+    <nav class="course-nav" aria-label="Navegar pelas trilhas"><a href="#finance-review">Revisão de finanças</a><a href="#unidades">Saúde</a><a href="#finanzas">Finanças</a><a href="#english">Inglês · Capítulo 6</a><a href="#filosofia">Filosofia</a><a href="#geografia">Geografia</a></nav>
     <div class="profile"><span class="level">ESTUDANTE INTERMEDIÁRIO</span><span class="xp">✦ <b id="xp-count">0</b> XP</span></div>
   </header>
   <main id="inicio">
@@ -42,12 +42,24 @@
       <div class="section-heading"><div><p class="eyebrow">FILOSOFIA · CAPÍTULO 7 · ÉTICA</p><h2 id="philosophy-heading">Ética: escolhas e convivência</h2><p>Estude as teorias éticas e aplique os conceitos a situações do cotidiano.</p></div><span class="unit-count" id="philosophy-count">12 episódios</span></div>
       <div class="card-row" id="philosophy-cards"></div>
     </section>
+
+    <section id="geografia" class="unit-section" aria-labelledby="geography-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">GEOGRAFIA · BRASIL · 3 CAPÍTULOS</p>
+          <h2 id="geography-heading">Conhecendo as regiões do Brasil</h2>
+          <p>Explore paisagens, população, natureza e atividades econômicas das regiões Norte, Nordeste e Centro-Oeste.</p>
+        </div>
+        <span class="unit-count" id="geography-count">21 episódios</span>
+      </div>
+      <div class="card-row" id="geography-cards"></div>
+    </section>
     <section class="unit-section review-section" aria-labelledby="review-heading"><div class="section-heading"><div><p class="eyebrow">REVISÃO INTELIGENTE</p><h2 id="review-heading">Sua próxima tentativa</h2><p>Questões que você errou ficam guardadas aqui para praticar novamente.</p></div></div><div class="card-row" id="review-cards"><div class="empty-state">Nenhum erro por aqui. Continue praticando!</div></div></section>
     <footer>GU<span>FLIX</span><small>Aprender idiomas pode ser uma boa história.</small></footer>
   </main>
   <dialog id="quiz-modal" aria-labelledby="quiz-title"><div class="modal-shell"><button class="close-btn" id="close-modal" aria-label="Fechar">×</button><div class="quiz-topline"><span id="quiz-unit">UNIDADE</span><span id="quiz-step"></span></div><h2 id="quiz-title"></h2><section id="lesson-panel" class="lesson-panel"><p class="lesson-kicker">ANTES DE PRATICAR</p><div id="lesson-copy"></div><div class="example-box"><span>EXEMPLO</span><p id="lesson-example"></p><small id="lesson-translation"></small></div><button id="begin-exercise" class="primary-button">Começar atividade <span>→</span></button></section><section id="exercise-panel" hidden><p id="quiz-question" class="question"></p><p id="question-translation" class="translation"></p><div id="quiz-hint" class="hint"></div><div id="quiz-options" class="options"></div><div id="quiz-feedback" class="feedback" aria-live="polite" hidden></div><div class="modal-actions"><button id="next-question" class="primary-button" hidden>Continuar <span>→</span></button></div></section></div></dialog>
   <script src="app.js?v=12"></script>
   <script src="pedagogy.js?v=7"></script>
-  <script src="finance-extra.js?v=1"></script>
+  <script src="finance-extra.js?v=1"></script>\n  <script src="geography.js?v=1"></script>
 </body>
 </html>
