@@ -549,7 +549,7 @@ const geographyEpisodes = [
   }
 ];
 
-for (const item of geographyEpisodes) {
+for (const item of geographyEpisodes.filter(item => !item.id.startsWith('geo-n-'))) {
   questions.push({
     id: item.id,
     unit: 'Geografia_Brasil',

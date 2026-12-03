@@ -33,3 +33,8 @@ Envie todos estes arquivos para a raiz do repositório:
 `index.html`, `styles.css`, `app.js`, `pedagogy.js`, `finance-extra.js`, `geography.js` e `README.md`.
 
 Não há etapa de build. O `geography.js` deve ser carregado depois de `app.js`, `pedagogy.js` e `finance-extra.js`, como já configurado no `index.html`.
+
+
+## Módulo exclusivo — Geografia: Região Norte
+
+Criado o módulo **Região Norte do Brasil — Amazônia Viva**, separado da trilha geral de Geografia. São 28 episódios com explicação, dica, questão e justificativa, reunindo o capítulo 7 do livro didático (páginas 8–37) e as questões 1–10 do Trabalho de Recuperação Final. Temas: território e estados; clima; vegetação; terra firme, várzea e igapó; serapilheira; evapotranspiração e rios voadores; chuvas convectivas; relevo; rios e bacias; SAGA; Rio Hamza; povoamento indígena e colonial; ciclo da borracha; Amazônia Legal e Internacional; Transamazônica; Zona Franca de Manaus; mineração; sustentabilidade e conservação.
