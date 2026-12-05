@@ -38,3 +38,17 @@ Não há etapa de build. O `geography.js` deve ser carregado depois de `app.js`,
 ## Módulo exclusivo — Geografia: Região Norte
 
 Criado o módulo **Região Norte do Brasil — Amazônia Viva**, separado da trilha geral de Geografia. São 28 episódios com explicação, dica, questão e justificativa, reunindo o capítulo 7 do livro didático (páginas 8–37) e as questões 1–10 do Trabalho de Recuperação Final. Temas: território e estados; clima; vegetação; terra firme, várzea e igapó; serapilheira; evapotranspiração e rios voadores; chuvas convectivas; relevo; rios e bacias; SAGA; Rio Hamza; povoamento indígena e colonial; ciclo da borracha; Amazônia Legal e Internacional; Transamazônica; Zona Franca de Manaus; mineração; sustentabilidade e conservação.
+
+
+## Módulos exclusivos — Nordeste e Centro-Oeste
+
+Foram acrescentados dois módulos separados, mantendo o módulo Região Norte:
+
+- **Região Nordeste — Capítulo 8:** 20 episódios.
+- **Região Centro-Oeste — Capítulo 9:** 30 episódios.
+
+Cada episódio apresenta explicação, exemplo, dica, pergunta de múltipla escolha, resposta correta e justificativa. O conteúdo foi organizado a partir do livro didático Bernoulli (capítulos 8 e 9) e do Trabalho de Recuperação Final (questões 11 a 21). As questões discursivas foram adaptadas para múltipla escolha, preservando os assuntos avaliados.
+
+### Publicação
+
+Envie todos os arquivos deste ZIP para a raiz do repositório, substituindo os arquivos correspondentes e adicionando `geography-northeast.js` e `geography-centrewest.js`. Os dois novos scripts são carregados depois dos demais módulos de Geografia.
