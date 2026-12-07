@@ -565,4 +565,3 @@ for (const item of geographyEpisodes.filter(item => !item.id.startsWith('geo-n-'
     options: item.opts.map(([label, correct]) => [label, correct, ''])
   });
 }
-render();

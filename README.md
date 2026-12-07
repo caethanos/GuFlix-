@@ -52,3 +52,30 @@ Cada episódio apresenta explicação, exemplo, dica, pergunta de múltipla esco
 ### Publicação
 
 Envie todos os arquivos deste ZIP para a raiz do repositório, substituindo os arquivos correspondentes e adicionando `geography-northeast.js` e `geography-centrewest.js`. Os dois novos scripts são carregados depois dos demais módulos de Geografia.
+
+
+## Revisão direcionada — Região Centro-Oeste
+
+A trilha do Centro-Oeste foi simplificada para acompanhar diretamente as questões 16 a 21 do Trabalho de Recuperação Final: vegetação, climas, povoamento, quatro bacias hidrográficas, verdadeiro/falso e associação entre estados e regiões. O módulo possui 9 atividades curtas, agrupadas nesses 6 tópicos. Conteúdo conferido com o capítulo 9 da apostila Bernoulli e com o enunciado do trabalho.
+
+
+## Atualização Centro-Oeste (dezembro de 2026)
+- Trilha alinhada às questões 16 a 21 do trabalho de Geografia.
+- 15 atividades interativas com explicação antes da pergunta e comentário após cada resposta incorreta.
+- Ilustrações incorporadas às explicações: Cerrado, Pantanal, construção de Brasília e hidrografia.
+- Cada explicação mantém vocabulário geográfico e inclui referência ao conteúdo de estudo.
+- Para publicar, envie todos os arquivos e imagens desta pasta ao mesmo diretório do site no Netlify/GitHub.
+
+## Estudo guiado
+
+Abra `index.html` na mesma pasta dos demais arquivos. O GuFlix abre em Geografia, com 107 estações em 21 módulos. Filosofia tem sete módulos com explicações curtas e atividades baseadas no Trabalho Final do 7º ano. Espanhol, Inglês e Finanças estão em **Outras trilhas**.
+
+1. Estude uma estação por vez. Abra **Guardar para mais tarde** para ver a pista de memória.
+2. Revise as ideias do módulo e leia a pergunta que será respondida por escrito.
+3. Faça os exercícios objetivos, com correção imediata e nova tentativa em caso de erro.
+4. Envie a resposta escrita de memória e confira a resposta de referência. Depois de confirmar a conferência, você ganha uma estrela e libera o próximo módulo da mesma trilha.
+5. A primeira revisão escrita fica disponível em 24 horas. As seguintes são espaçadas em 3, 7, 14 e 30 dias.
+
+A agenda, os rascunhos e o progresso ficam no navegador. Os módulos usam o conteúdo incorporado à plataforma. As explicações e os exercícios são recursos de estudo. O PDF digitalizado do Trabalho Final de Filosofia permanece no pacote de entrega original.
+
+Para publicar, mantenha juntos o HTML, o CSS, todos os scripts e as imagens.

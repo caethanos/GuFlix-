@@ -602,4 +602,3 @@ const northeastGeographyEpisodes = [
   }
 ];
 for (const item of northeastGeographyEpisodes) questions.push(item);
-render();

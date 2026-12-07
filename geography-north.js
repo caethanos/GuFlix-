@@ -842,4 +842,3 @@ const northGeographyEpisodes = [
   }
 ];
 for (const item of northGeographyEpisodes) questions.push(item);
-render();

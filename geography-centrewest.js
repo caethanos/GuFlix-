@@ -1,5 +1,339 @@
-/* Conteúdo baseado no livro didático, capítulo 9, e no Trabalho de Recuperação Final, questões 11–21. */
+/* Trilha de revisão enxuta, organizada diretamente pelas questões 16 a 21 do Trabalho de Recuperação Final. Conteúdo baseado na apostila Bernoulli, capítulo 9. */
 const centreWestGeographyEpisodes = [
+  {
+    "id": "co-q16-vegetacao",
+    "image": "cerrado.jpg",
+    "title": "16. Vegetação do Centro-Oeste",
+    "unit": "Geografia_Regiao_Centro_Oeste",
+    "question": "Quais são os três biomas/ambientes vegetais destacados no capítulo para o Centro-Oeste?",
+    "options": [
+      [
+        "Cerrado, Pantanal e Floresta Amazônica.",
+        true,
+        ""
+      ],
+      [
+        "Caatinga, Mata dos Cocais e Mata Atlântica.",
+        false,
+        ""
+      ],
+      [
+        "Pampa, Mata de Araucárias e Caatinga.",
+        false,
+        ""
+      ]
+    ],
+    "lesson": "O Cerrado ocupa a maior parte da região: tem troncos e galhos retorcidos, cascas grossas e raízes profundas. O Pantanal é uma grande planície de inundação; sua vegetação é diversificada, com espécies do Cerrado e da Amazônia. A Floresta Amazônica é densa, com árvores de grande porte, folhas largas e grande biodiversidade.",
+    "lessonExample": "Para reconhecer: Cerrado = árvores retorcidas; Pantanal = áreas alagáveis; Amazônia = floresta densa e biodiversa.",
+    "lessonTranslation": "",
+    "tip": "Memorize uma característica de cada formação vegetal.",
+    "explanation": "Esses são os três ambientes vegetais destacados no capítulo.",
+    "errorExplanation": "As outras formações pertencem a outras paisagens brasileiras.",
+    "source": "Apostila Bernoulli, cap. 9, p. 94–95; trabalho, questão 16"
+  },
+  {
+    "id": "co-q17-clima",
+    "image": "pantanal.jpg",
+    "title": "17. Climas do Centro-Oeste",
+    "unit": "Geografia_Regiao_Centro_Oeste",
+    "question": "Quais são os três climas principais apresentados para a região Centro-Oeste?",
+    "options": [
+      [
+        "Tropical, equatorial e tropical de altitude.",
+        true,
+        ""
+      ],
+      [
+        "Semiárido, subtropical e polar.",
+        false,
+        ""
+      ],
+      [
+        "Equatorial, mediterrâneo e desértico.",
+        false,
+        ""
+      ]
+    ],
+    "lesson": "O capítulo apresenta três climas: tropical, com temperaturas altas, verão chuvoso e inverno seco; equatorial, também quente, com pouca variação de temperatura e chuvas significativas no período chuvoso; e tropical de altitude, com temperaturas mais amenas, principalmente no inverno.",
+    "lessonExample": "Tropical = verão chuvoso e inverno seco. Equatorial = quente e chuvoso. Tropical de altitude = mais ameno.",
+    "lessonTranslation": "",
+    "tip": "Associe cada clima à sua característica principal.",
+    "explanation": "São exatamente os três tipos climáticos indicados no mapa da apostila.",
+    "errorExplanation": "As demais opções incluem climas que não aparecem como os três principais do capítulo.",
+    "source": "Apostila Bernoulli, cap. 9, p. 92–93; trabalho, questão 17"
+  },
+  {
+    "id": "co-q18-povoamento",
+    "image": "brasilia.jpg",
+    "title": "18. Povoamento e construção de Brasília",
+    "unit": "Geografia_Regiao_Centro_Oeste",
+    "question": "Quais fatores importantes contribuíram para o povoamento do Centro-Oeste?",
+    "options": [
+      [
+        "A construção de Brasília, a migração de trabalhadores e os incentivos governamentais à ocupação e à agropecuária.",
+        true,
+        ""
+      ],
+      [
+        "A instalação de grandes portos marítimos e a pesca oceânica.",
+        false,
+        ""
+      ],
+      [
+        "A concentração de indústrias litorâneas e a exploração de petróleo no mar.",
+        false,
+        ""
+      ]
+    ],
+    "lesson": "A construção de Brasília ajudou a interiorizar a capital e descentralizar atividades econômicas do Sudeste. Durante a obra, trabalhadores de diferentes regiões migraram para a nova capital; muitos ficaram e são conhecidos como candangos. Depois, incentivos fiscais e créditos, empresas, fazendeiros e a expansão da fronteira agrícola estimularam novas migrações e o agronegócio.",
+    "lessonExample": "Candangos = trabalhadores que migraram para participar da construção de Brasília.",
+    "lessonTranslation": "",
+    "tip": "Lembre-se de Brasília, candangos, incentivos e expansão agropecuária.",
+    "explanation": "Esses fatores aparecem no capítulo como elementos importantes da ocupação regional.",
+    "errorExplanation": "As alternativas incorretas descrevem atividades litorâneas que não explicam o povoamento do Centro-Oeste.",
+    "source": "Apostila Bernoulli, cap. 9, p. 88–91; trabalho, questão 18"
+  },
+  {
+    "id": "co-q19-amazonica",
+    "image": "hidrografia.jpg",
+    "title": "19. Bacia Amazônica",
+    "unit": "Geografia_Regiao_Centro_Oeste",
+    "question": "O que a apostila destaca sobre a Bacia Amazônica no Centro-Oeste?",
+    "options": [
+      [
+        "Banha Mato Grosso e abriga nascentes de afluentes do Amazonas, como o Rio Xingu.",
+        true,
+        ""
+      ],
+      [
+        "É a bacia localizada no Pantanal e usada para transportar mercadorias do Mercosul.",
+        false,
+        ""
+      ],
+      [
+        "É a bacia onde está a Usina de Itaipu.",
+        false,
+        ""
+      ]
+    ],
+    "lesson": "A Bacia Amazônica banha o estado de Mato Grosso e abriga nascentes de afluentes do Rio Amazonas, como o Rio Xingu. O capítulo também menciona áreas de Cerrado e Floresta Amazônica, animais endêmicos, famílias ribeirinhas e terras indígenas.",
+    "lessonExample": "Palavra-chave: Rio Xingu.",
+    "lessonTranslation": "",
+    "tip": "Associe a Bacia Amazônica a Mato Grosso e ao Rio Xingu.",
+    "explanation": "Essa é a descrição apresentada no quadro da apostila.",
+    "errorExplanation": "Pantanal e Itaipu estão associados a outras bacias.",
+    "source": "Apostila Bernoulli, cap. 9, p. 98; trabalho, questão 19"
+  },
+  {
+    "id": "co-q19-tocantins",
+    "image": "hidrografia.jpg",
+    "title": "19. Bacia Tocantins-Araguaia",
+    "unit": "Geografia_Regiao_Centro_Oeste",
+    "question": "Qual característica da Bacia Tocantins-Araguaia é destacada no capítulo?",
+    "options": [
+      [
+        "É a maior bacia inteiramente brasileira e é usada para transporte e geração de energia elétrica.",
+        true,
+        ""
+      ],
+      [
+        "É a bacia do Pantanal, com navegação para o Mercosul.",
+        false,
+        ""
+      ],
+      [
+        "É conhecida principalmente pela Usina Binacional de Itaipu.",
+        false,
+        ""
+      ]
+    ],
+    "lesson": "A Bacia Tocantins-Araguaia é apresentada como a maior bacia hidrográfica inteiramente brasileira. Seus rios são utilizados pelas populações ribeirinhas para transporte e também para a geração de energia elétrica.",
+    "lessonExample": "Palavras-chave: maior bacia totalmente brasileira, transporte e energia.",
+    "lessonTranslation": "",
+    "tip": "Não confunda Tucuruí/Tocantins-Araguaia com Itaipu/Paraná.",
+    "explanation": "A descrição corresponde ao quadro da Bacia Tocantins-Araguaia.",
+    "errorExplanation": "Mercosul e Itaipu são relacionados à Bacia do Paraguai e à Bacia do Paraná, respectivamente.",
+    "source": "Apostila Bernoulli, cap. 9, p. 99; trabalho, questão 19"
+  },
+  {
+    "id": "co-q19-paraguai",
+    "image": "pantanal.jpg",
+    "title": "19. Bacia do Paraguai",
+    "unit": "Geografia_Regiao_Centro_Oeste",
+    "question": "Como a Bacia do Paraguai se relaciona ao Pantanal e à economia?",
+    "options": [
+      [
+        "Está localizada no Pantanal; a navegação transporta mercadorias e as cheias formam lagoas e depositam sedimentos nas várzeas.",
+        true,
+        ""
+      ],
+      [
+        "Abriga o Rio Xingu e nascentes de afluentes do Amazonas.",
+        false,
+        ""
+      ],
+      [
+        "É a bacia onde fica a Usina de Itaipu.",
+        false,
+        ""
+      ]
+    ],
+    "lesson": "A Bacia do Paraguai está localizada no Pantanal. Seus trechos de planície facilitam a navegação, usada no transporte de mercadorias para países do Mercosul. Nas cheias, formam-se lagoas e sedimentos são depositados nas várzeas, tornando o solo fértil.",
+    "lessonExample": "Palavras-chave: Pantanal, cheias, navegação e Mercosul.",
+    "lessonTranslation": "",
+    "tip": "Associe Paraguai a Pantanal e transporte de mercadorias.",
+    "explanation": "Essas características estão descritas no material didático.",
+    "errorExplanation": "Rio Xingu pertence à descrição da Bacia Amazônica; Itaipu está na Bacia do Paraná.",
+    "source": "Apostila Bernoulli, cap. 9, p. 98; trabalho, questão 19"
+  },
+  {
+    "id": "co-q19-parana",
+    "image": "hidrografia.jpg",
+    "title": "19. Bacia do Paraná",
+    "unit": "Geografia_Regiao_Centro_Oeste",
+    "question": "Qual é o principal destaque econômico da Bacia do Paraná no capítulo?",
+    "options": [
+      [
+        "A geração de energia pela Usina Binacional de Itaipu e o uso da navegação para circulação de mercadorias.",
+        true,
+        ""
+      ],
+      [
+        "A presença do Pantanal e o transporte fluvial para países do Mercosul.",
+        false,
+        ""
+      ],
+      [
+        "As nascentes do Rio Xingu e a presença de terras indígenas.",
+        false,
+        ""
+      ]
+    ],
+    "lesson": "A Bacia do Paraná também está presente em outras regiões brasileiras. É muito aproveitada para a geração de energia. A Usina Binacional de Itaipu gera energia para o Brasil e o Paraguai. A navegação também é utilizada para a circulação de mercadorias.",
+    "lessonExample": "Palavras-chave: Rio Paraná, Itaipu, energia e navegação.",
+    "lessonTranslation": "",
+    "tip": "Itaipu = Bacia do Paraná.",
+    "explanation": "A apostila destaca Itaipu e a navegação nessa bacia.",
+    "errorExplanation": "Pantanal é associado à Bacia do Paraguai; Rio Xingu, à Bacia Amazônica.",
+    "source": "Apostila Bernoulli, cap. 9, p. 99; trabalho, questão 19"
+  },
+  {
+    "id": "co-q20-caracteristicas",
+    "image": "cerrado.jpg",
+    "title": "20. Verdadeiro ou falso",
+    "unit": "Geografia_Regiao_Centro_Oeste",
+    "question": "Qual sequência marca corretamente as afirmações sobre o Centro-Oeste? I. Possui Mato Grosso. II. É a região mais populosa do Brasil. III. Possui três estados e o Distrito Federal. IV. Tem grande força econômica no agronegócio. V. Destaca-se na produção de soja.",
+    "options": [
+      [
+        "V – F – V – V – V.",
+        true,
+        ""
+      ],
+      [
+        "V – V – F – V – F.",
+        false,
+        ""
+      ],
+      [
+        "F – F – V – F – V.",
+        false,
+        ""
+      ]
+    ],
+    "lesson": "O Centro-Oeste possui Mato Grosso, Mato Grosso do Sul e Goiás, além do Distrito Federal. Não é a região mais populosa do Brasil. O agronegócio tem grande importância econômica e a região se destaca na produção de soja.",
+    "lessonExample": "Atenção à afirmação II: é falsa. A região não é a mais populosa do país.",
+    "lessonTranslation": "",
+    "tip": "Decore a sequência: V, F, V, V, V.",
+    "explanation": "A sequência considera a composição política e a importância do agronegócio.",
+    "errorExplanation": "A afirmação de que o Centro-Oeste é a região mais populosa é falsa.",
+    "source": "Trabalho de Geografia, questão 20; apostila Bernoulli, cap. 9"
+  },
+  {
+    "id": "co-q21-estados",
+    "image": "brasilia.jpg",
+    "title": "21. Estados e regiões brasileiras",
+    "unit": "Geografia_Regiao_Centro_Oeste",
+    "question": "Na questão de associação das regiões, qual é a sequência correta para Mato Grosso, Tocantins, Pernambuco, Goiás, Amazonas e Bahia?",
+    "options": [
+      [
+        "3 – 1 – 2 – 3 – 1 – 2.",
+        true,
+        ""
+      ],
+      [
+        "1 – 3 – 2 – 1 – 3 – 2.",
+        false,
+        ""
+      ],
+      [
+        "3 – 2 – 1 – 3 – 2 – 1.",
+        false,
+        ""
+      ]
+    ],
+    "lesson": "A questão usa esta legenda: 1 = Norte; 2 = Nordeste; 3 = Centro-Oeste. Assim: Mato Grosso (3), Tocantins (1), Pernambuco (2), Goiás (3), Amazonas (1) e Bahia (2).",
+    "lessonExample": "Centro-Oeste: Mato Grosso e Goiás. Norte: Tocantins e Amazonas. Nordeste: Pernambuco e Bahia.",
+    "lessonTranslation": "",
+    "tip": "Memorize os estados citados no exercício por região.",
+    "explanation": "A sequência segue a legenda impressa no trabalho.",
+    "errorExplanation": "Confira a legenda antes de marcar: 1 Norte, 2 Nordeste e 3 Centro-Oeste.",
+    "source": "Trabalho de Geografia, questão 21"
+  }
+
+  ,{
+    id: "co-extra-vegetacao-cerrado", title: "Vegetação · características do Cerrado", unit: "Geografia_Regiao_Centro_Oeste", image: "cerrado.jpg",
+    question: "Quais características ajudam a identificar a vegetação do Cerrado?",
+    options: [["Árvores com troncos e galhos retorcidos, cascas grossas e raízes profundas.",true],["Vegetação rasteira de clima polar, coberta por neve durante o ano.",false],["Floresta densa, sempre alagada e formada apenas por árvores de pequeno porte.",false]],
+    lesson: "O Cerrado é a formação vegetal predominante na Região Centro-Oeste. Apresenta árvores com troncos e galhos retorcidos, cascas grossas e raízes profundas, características relacionadas às condições naturais da região.",
+    lessonExample: "Observe a imagem: árvores espaçadas, troncos retorcidos e raízes profundas são características do Cerrado.", tip: "Associe Cerrado a troncos retorcidos, cascas grossas e raízes profundas.",
+    explanation: "Essas são características marcantes da vegetação do Cerrado.", errorExplanation: "As alternativas incorretas descrevem paisagens que não correspondem às características do Cerrado.", source: "Apostila Bernoulli, capítulo 9; questão 16 do trabalho."
+  },
+  {
+    id: "co-extra-clima-tropical", title: "Clima · tropical", unit: "Geografia_Regiao_Centro_Oeste", image: "pantanal.jpg",
+    question: "Qual característica corresponde ao clima tropical predominante na região?",
+    options: [["Temperaturas elevadas, verão chuvoso e inverno seco.",true],["Temperaturas baixas durante todo o ano e ocorrência de neve.",false],["Ausência de estação chuvosa e chuvas raras durante todo o ano.",false]],
+    lesson: "O clima tropical apresenta temperaturas elevadas, com duas estações bem definidas: verão chuvoso e inverno seco. A região também apresenta áreas de clima equatorial e tropical de altitude.",
+    lessonExample: "Tropical: verão chuvoso / inverno seco.", tip: "Lembre-se da alternância entre verão chuvoso e inverno seco.",
+    explanation: "Essa alternância entre uma estação chuvosa e outra seca caracteriza o clima tropical apresentado no capítulo.", errorExplanation: "As outras alternativas não correspondem ao padrão climático descrito para o Centro-Oeste.", source: "Apostila Bernoulli, capítulo 9; questão 17 do trabalho."
+  },
+  {
+    id: "co-extra-candangos", title: "Povoamento · os candangos", unit: "Geografia_Regiao_Centro_Oeste", image: "brasilia.jpg",
+    question: "Como são chamados os trabalhadores que migraram para participar da construção de Brasília?",
+    options: [["Candangos.",true],["Bandeirantes.",false],["Seringueiros.",false]],
+    lesson: "A construção de Brasília atraiu trabalhadores de diferentes regiões do país. Esses trabalhadores ficaram conhecidos como candangos. A construção da nova capital contribuiu para a ocupação do interior do Brasil.",
+    lessonExample: "Candangos = trabalhadores que participaram da construção de Brasília.", tip: "Associe a palavra candangos à construção de Brasília.",
+    explanation: "O termo candangos identifica os trabalhadores que migraram para trabalhar na construção de Brasília.", errorExplanation: "Bandeirantes e seringueiros estão ligados a outros processos históricos e atividades econômicas, não ao nome dado aos trabalhadores da construção de Brasília.", source: "Apostila Bernoulli, capítulo 9; questão 18 do trabalho."
+  },
+  {
+    id: "co-extra-bacia-paraguai", title: "Hidrografia · cheias do Pantanal", unit: "Geografia_Regiao_Centro_Oeste", image: "pantanal.jpg",
+    question: "O que acontece nas áreas do Pantanal durante as cheias dos rios da Bacia do Paraguai?",
+    options: [["Formam-se lagoas e ocorre o depósito de sedimentos nas várzeas.",true],["Ocorre o congelamento permanente dos rios.",false],["As águas deixam de circular e a planície se transforma em deserto.",false]],
+    lesson: "A Bacia do Paraguai abrange o Pantanal. Durante as cheias, formam-se lagoas e ocorre o depósito de sedimentos nas várzeas, contribuindo para a fertilidade do solo. A navegação também é utilizada para o transporte de mercadorias.",
+    lessonExample: "Bacia do Paraguai = Pantanal, cheias, lagoas, várzeas e navegação.", tip: "Lembre-se da relação entre as cheias e a formação de lagoas.",
+    explanation: "As cheias são parte importante da dinâmica natural do Pantanal.", errorExplanation: "As alternativas incorretas não descrevem o regime de cheias e a dinâmica das várzeas pantaneiras.", source: "Apostila Bernoulli, capítulo 9; questão 19 do trabalho."
+  },
+  {
+    id: "co-extra-estados", title: "Organização política · estados e Distrito Federal", unit: "Geografia_Regiao_Centro_Oeste", image: "brasilia.jpg",
+    question: "Quais unidades federativas formam a Região Centro-Oeste?",
+    options: [["Mato Grosso, Mato Grosso do Sul, Goiás e Distrito Federal.",true],["Mato Grosso, Tocantins, Goiás e Minas Gerais.",false],["Goiás, Bahia, Mato Grosso do Sul e Paraná.",false]],
+    lesson: "A Região Centro-Oeste é formada por três estados — Mato Grosso, Mato Grosso do Sul e Goiás — e pelo Distrito Federal, onde está localizada Brasília, a capital do Brasil.",
+    lessonExample: "3 estados + 1 Distrito Federal.", tip: "Não confunda Mato Grosso com Mato Grosso do Sul; ambos fazem parte do Centro-Oeste.",
+    explanation: "A região possui três estados e o Distrito Federal.", errorExplanation: "Tocantins pertence à Região Norte; Minas Gerais e Paraná pertencem a outras regiões; Bahia pertence ao Nordeste.", source: "Apostila Bernoulli, capítulo 9; questão 20 do trabalho."
+  },
+  {
+    id: "co-extra-associacao", title: "Localização · identifique as regiões", unit: "Geografia_Regiao_Centro_Oeste", image: "brasilia.jpg",
+    question: "Qual alternativa apresenta somente estados da Região Centro-Oeste?",
+    options: [["Mato Grosso, Mato Grosso do Sul e Goiás.",true],["Tocantins, Amazonas e Pará.",false],["Bahia, Pernambuco e Ceará.",false]],
+    lesson: "Para resolver a associação do trabalho, utilize a legenda: 1 = Norte; 2 = Nordeste; 3 = Centro-Oeste. Mato Grosso e Goiás são do Centro-Oeste; Tocantins e Amazonas são do Norte; Pernambuco e Bahia são do Nordeste.",
+    lessonExample: "Mato Grosso (3), Tocantins (1), Pernambuco (2), Goiás (3), Amazonas (1), Bahia (2).", tip: "Leia a legenda antes de associar os estados às regiões.",
+    explanation: "Mato Grosso, Mato Grosso do Sul e Goiás pertencem ao Centro-Oeste.", errorExplanation: "Tocantins e Amazonas pertencem ao Norte; Bahia e Pernambuco pertencem ao Nordeste.", source: "Trabalho de Geografia, questão 21."
+  }
+
+];
+for (const item of centreWestGeographyEpisodes) questions.push(item);
+
+// Episódios da trilha anterior, mantidos com os IDs originais.
+const centreWestSupplementalEpisodes = [
   {
     "id": "co-01",
     "title": "Estados do Centro-Oeste",
@@ -901,5 +1235,4 @@ const centreWestGeographyEpisodes = [
     "source": "Livro, cap. 9, introdução e economia"
   }
 ];
-for (const item of centreWestGeographyEpisodes) questions.push(item);
-render();
+questions.push(...centreWestSupplementalEpisodes);

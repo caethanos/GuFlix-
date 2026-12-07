@@ -46,4 +46,3 @@ const financeExtra = [
 for (const item of financeExtra) {
   questions.push({id:item.id,unit:'U06_Finanzas',title:item.title,question:item.question,promptPt:item.pt,lesson:item.lesson,lessonExample:item.example,lessonTranslation:item.examplePt,tip:item.tip,explanation:item.explain,errorExplanation:item.error,options:item.choices.map((choice,index)=>[choice[0],index===item.correct,choice[1]])});
 }
-render();

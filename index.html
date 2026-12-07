@@ -4,20 +4,64 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#141414">
-  <meta name="description" content="Aprenda espanhol e inglês com trilhas interativas e acompanhe seu progresso por episódio.">
-  <title>Guflix — Aprenda idiomas jogando</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Estude idiomas, Geografia e Filosofia com trilhas interativas e atividades de memorização.">
+  <title>Guflix — Trilhas de estudo</title>
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="Guflix início">GU<span>FLIX</span></a>
-    <nav class="course-nav" aria-label="Navegar pelas trilhas"><a href="#finance-review">Revisão de finanças</a><a href="#unidades">Saúde</a><a href="#finanzas">Finanças</a><a href="#english">Inglês · Capítulo 6</a><a href="#filosofia">Filosofia</a><a href="#geografia-norte">Região Norte</a><a href="#geografia-nordeste">Região Nordeste</a><a href="#geografia-centro-oeste">Centro-Oeste</a><a href="#geografia">Outras regiões</a></nav>
-    <div class="profile"><span class="level">ESTUDANTE INTERMEDIÁRIO</span><span class="xp">✦ <b id="xp-count">0</b> XP</span></div>
+    <nav class="course-nav" aria-label="Áreas de estudo">
+      <button type="button" data-area="geo" aria-pressed="true">Geografia</button>
+      <button type="button" data-area="phi" aria-pressed="false">Filosofia</button>
+      <button type="button" data-area="extras" aria-pressed="false">Outras trilhas</button>
+    </nav>
+    <div class="profile"><span class="xp" id="study-stars" aria-label="Estrelas conquistadas">★ 0</span><span class="xp" id="legacy-xp" hidden>✦ <b id="xp-count">0</b> XP</span></div>
   </header>
   <main id="inicio">
+    <section id="estudo" class="study-home" aria-labelledby="study-title">
+      <div class="study-banner">
+        <div>
+          <p class="eyebrow">GUFLIX · CASTELO DA MEMÓRIA</p>
+          <h1 id="study-title">Geografia</h1>
+          <p id="study-intro">Escolha uma trilha para explorar as regiões do Brasil.</p>
+        </div>
+        <span id="study-emblem" aria-hidden="true">🧭</span>
+      </div>
+      <section id="study-agenda" class="study-agenda" aria-labelledby="study-agenda-title" hidden>
+        <h2 id="study-agenda-title">Sua próxima revisão</h2>
+        <div id="study-due"></div>
+      </section>
+      <section id="study-map" aria-label="Trilhas e módulos">
+        <div id="study-tracks" class="study-tracks"></div>
+        <div class="study-map-heading"><h2 id="study-map-title">Módulos</h2><span id="study-track-progress"></span></div>
+        <div id="study-modules" class="study-modules"></div>
+      </section>
+      <section id="study-player" class="study-player" aria-labelledby="study-step-title" hidden>
+        <button type="button" id="study-back" class="study-link">← Voltar aos módulos</button>
+        <p id="study-step-count" class="eyebrow"></p>
+        <h2 id="study-step-title" tabindex="-1"></h2>
+        <div id="study-body"></div>
+      </section>
+      <p id="study-storage" class="memory-error" hidden>O navegador não permitiu salvar. Mantenha esta página aberta para preservar a sessão.</p>
+    </section>
+    <div id="study-extras" hidden>
+    <p id="progress-storage" class="memory-error" hidden>O navegador bloqueou o armazenamento. Mantenha a página aberta para preservar seu progresso.</p>
+
+    <section id="memoria" hidden class="unit-section memory-section" aria-labelledby="memory-heading">
+      <div class="section-heading"><div><h2 id="memory-heading">Castelo da memória</h2>
+      <p>Visite uma estação, revise com o material e depois responda à mesma pergunta de memória.</p></div></div>
+      <label for="memory-track">Escolha uma sala</label>
+      <select id="memory-track"></select>
+      <div class="memory-grid" id="memory-episodes"></div>
+      <h3>Agenda de revisão escrita</h3>
+      <p id="memory-storage" class="memory-error" hidden>O navegador bloqueou o armazenamento. O progresso ficará disponível somente enquanto esta página estiver aberta.</p>
+      <p id="memory-status" role="status"></p>
+      <div class="memory-grid" id="memory-agenda"></div>
+    </section>
     <section id="finance-review" class="unit-section full-review-section" aria-labelledby="finance-review-heading"><div class="section-heading"><div><p class="eyebrow">TRILHA ESPECIAL · 50 QUESTÕES</p><h2 id="finance-review-heading">Revisão completa de finanças</h2><p>50 questões sobre a história do dinheiro, trocas, meios de pagamento, poupança e juros. Cada questão começa com explicação e exemplo.</p></div><span class="unit-count" id="finance-review-count">50 perguntas</span></div><div class="card-row"><button id="finance-review-start" class="episode-card full-review-card"><span class="number">ESPANHOL · FINANÇAS</span><span class="status-pill">50 perguntas</span><span class="card-title">Pratique Las Finanzas</span><span class="card-meta">▶ Iniciar revisão completa</span></button></div></section>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy"><p class="eyebrow">APRENDA NO SEU RITMO</p><h1 id="hero-title">Espanhol que fica<br><span>com você.</span></h1><p>Explore idiomas e filosofia, pratique no seu ritmo e acompanhe sua evolução — uma pergunta de cada vez.</p><a class="primary-link" href="#unidades">▶ &nbsp;Explorar trilhas</a></div>
+      <div class="hero-copy"><p class="eyebrow">APRENDA NO SEU RITMO</p><h1 id="hero-title">Idiomas e finanças<br><span>no seu ritmo.</span></h1><p>Explore idiomas e finanças, pratique no seu ritmo e acompanhe sua evolução — uma pergunta de cada vez.</p><a class="primary-link" href="#unidades">▶ &nbsp;Explorar trilhas</a></div>
       <div class="hero-art" aria-hidden="true"><span class="orb orb-one"></span><span class="orb orb-two"></span><span class="hero-mark">¡Hola!</span><span class="hero-caption">IDEIAS • IDIOMA • DESCOBERTAS</span></div>
     </section>
     <section class="progress-panel" aria-label="Seu progresso"><div><span class="eyebrow">SUA JORNADA</span><h2 id="progress-label">Vamos começar?</h2><p id="progress-detail">Responda às questões para construir sua sequência de aprendizado.</p></div><div class="progress-track" aria-label="Progresso geral"><div id="progress-fill"></div></div><strong id="progress-percent">0%</strong></section>
@@ -38,13 +82,13 @@
         <button class="episode-card" style="--c1:#45376b;--c2:#191728" onclick="openQuiz('eng-4')"><span class="number">CAPÍTULO 6 · 04</span><span class="status-pill">Não iniciado</span><span class="card-title">Emotions y adjetivos</span><span class="card-meta">▶ Iniciar episódio</span></button>
       </div>
     </section>
-    <section id="filosofia" class="unit-section" aria-labelledby="philosophy-heading">
+    <section id="filosofia" hidden class="unit-section" aria-labelledby="philosophy-heading">
       <div class="section-heading"><div><p class="eyebrow">FILOSOFIA · CAPÍTULO 7 · ÉTICA</p><h2 id="philosophy-heading">Ética: escolhas e convivência</h2><p>Estude as teorias éticas e aplique os conceitos a situações do cotidiano.</p></div><span class="unit-count" id="philosophy-count">12 episódios</span></div>
       <div class="card-row" id="philosophy-cards"></div>
     </section>
 
 
-    <section id="geografia-norte" class="unit-section" aria-labelledby="geography-north-heading">
+    <section id="geografia-norte" hidden class="unit-section" aria-labelledby="geography-north-heading">
       <div class="section-heading">
         <div><p class="eyebrow">GEOGRAFIA · CAPÍTULO 7 · AMAZÔNIA VIVA</p>
           <h2 id="geography-north-heading">Região Norte do Brasil</h2>
@@ -54,7 +98,7 @@
     </section>
 
 
-    <section id="geografia-nordeste" class="unit-section" aria-labelledby="geography-ne-heading">
+    <section id="geografia-nordeste" hidden class="unit-section" aria-labelledby="geography-ne-heading">
       <div class="section-heading">
         <div>
           <p class="eyebrow">GEOGRAFIA · CAPÍTULO 8 · UM RETRATO DO NORDESTE</p>
@@ -66,18 +110,19 @@
       <div class="card-row" id="geography-ne-cards"></div>
     </section>
 
-    <section id="geografia-centro-oeste" class="unit-section" aria-labelledby="geography-co-heading">
+    <section id="geografia-centro-oeste" hidden class="unit-section" aria-labelledby="geography-co-heading">
       <div class="section-heading">
         <div>
           <p class="eyebrow">GEOGRAFIA · CAPÍTULO 9 · O CORAÇÃO DO BRASIL</p>
           <h2 id="geography-co-heading">Região Centro-Oeste do Brasil</h2>
-          <p>Módulo exclusivo sobre povoamento, natureza, hidrografia e economia regional.</p>
+          <p>Trilha de estudo alinhada às questões 16 a 21 do trabalho: explicações completas, imagens e prática interativa com correção comentada.</p>
         </div>
-        <span class="unit-count" id="geography-co-count">30 episódios</span>
+        <span class="unit-count" id="geography-co-count">45 atividades</span>
       </div>
       <div class="card-row" id="geography-co-cards"></div>
     </section>
-\n    <section id="geografia" class="unit-section" aria-labelledby="geography-heading">
+
+    <section id="geografia" hidden class="unit-section" aria-labelledby="geography-heading">
       <div class="section-heading">
         <div>
           <p class="eyebrow">GEOGRAFIA · BRASIL · 3 CAPÍTULOS</p>
@@ -90,12 +135,28 @@
     </section>
     <section class="unit-section review-section" aria-labelledby="review-heading"><div class="section-heading"><div><p class="eyebrow">REVISÃO INTELIGENTE</p><h2 id="review-heading">Sua próxima tentativa</h2><p>Questões que você errou ficam guardadas aqui para praticar novamente.</p></div></div><div class="card-row" id="review-cards"><div class="empty-state">Nenhum erro por aqui. Continue praticando!</div></div></section>
     <footer>GU<span>FLIX</span><small>Aprender idiomas pode ser uma boa história.</small></footer>
+    </div>
   </main>
-  <dialog id="quiz-modal" aria-labelledby="quiz-title"><div class="modal-shell"><button class="close-btn" id="close-modal" aria-label="Fechar">×</button><div class="quiz-topline"><span id="quiz-unit">UNIDADE</span><span id="quiz-step"></span></div><h2 id="quiz-title"></h2><section id="lesson-panel" class="lesson-panel"><p class="lesson-kicker">ANTES DE PRATICAR</p><div id="lesson-copy"></div><div class="example-box"><span>EXEMPLO</span><p id="lesson-example"></p><small id="lesson-translation"></small></div><button id="begin-exercise" class="primary-button">Começar atividade <span>→</span></button></section><section id="exercise-panel" hidden><p id="quiz-question" class="question"></p><p id="question-translation" class="translation"></p><div id="quiz-hint" class="hint"></div><div id="quiz-options" class="options"></div><div id="quiz-feedback" class="feedback" aria-live="polite" hidden></div><div class="modal-actions"><button id="next-question" class="primary-button" hidden>Continuar <span>→</span></button></div></section></div></dialog>
-  <script src="app.js?v=12"></script>
-  <script src="pedagogy.js?v=7"></script>
-  <script src="finance-extra.js?v=1"></script>
-  <script src="geography.js?v=1"></script>
-  <script src="geography-north.js?v=1"></script>\n  <script src="geography-northeast.js?v=1"></script>\n  <script src="geography-centrewest.js?v=1"></script>
+  <dialog id="quiz-modal" aria-labelledby="quiz-title"><div class="modal-shell"><button class="close-btn" id="close-modal" aria-label="Fechar">×</button><div class="quiz-topline"><span id="quiz-unit">UNIDADE</span><span id="quiz-step"></span></div><h2 id="quiz-title" tabindex="-1"></h2><section id="lesson-panel" class="lesson-panel"><p class="lesson-kicker">ANTES DE PRATICAR</p><div id="lesson-copy"></div><div id="lesson-diagram"></div><figure id="lesson-visual" class="lesson-visual" hidden><img id="lesson-image" alt=""><figcaption id="lesson-image-caption"></figcaption></figure><div class="example-box"><span>EXEMPLO</span><p id="lesson-example"></p><small id="lesson-translation"></small></div><p id="lesson-source" class="lesson-source"></p><button id="begin-exercise" class="primary-button">Começar atividade <span>→</span></button></section><section id="exercise-panel" hidden><p id="quiz-question" class="question"></p><p id="question-translation" class="translation"></p><div id="quiz-hint" class="hint"></div><div id="quiz-options" class="options"></div><div id="quiz-feedback" class="feedback" aria-live="polite" hidden></div><div class="modal-actions"><button id="next-question" class="primary-button" hidden>Continuar <span>→</span></button></div></section></div></dialog>
+
+  <dialog id="memory-dialog" aria-labelledby="memory-stage">
+    <div class="modal-shell">
+      <button type="button" class="close-btn" id="memory-close" aria-label="Fechar atividade">×</button>
+      <h2 id="memory-stage" tabindex="-1"></h2>
+      <p id="memory-dialog-storage" class="memory-error" hidden>O navegador bloqueou o armazenamento. Mantenha a página aberta para preservar sua resposta.</p>
+      <div id="memory-panel"></div>
+    </div>
+  </dialog>
+  <script src="app.js?v=14"></script>
+  <script src="pedagogy.js?v=8"></script>
+  <script src="finance-extra.js?v=2"></script>
+  <script src="geography.js?v=2"></script>
+  <script src="geography-north.js?v=2"></script>
+  <script src="geography-northeast.js?v=2"></script>
+  <script src="geography-centrewest.js?v=5"></script>
+  <script src="memoria-conteudo.js"></script>
+  <script src="memoria.js"></script>
+  <script src="estudo-conteudo.js"></script>
+  <script src="estudo.js"></script>
 </body>
 </html>
