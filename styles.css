@@ -264,3 +264,40 @@
   .philo-option { min-height:60px; padding:.9rem; font-size:1rem; }
   .philo-eval-btn,.philo-submit { width:100%; }
 }
+
+.philo-shortcuts {
+  position: sticky;
+  top: 76px;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: 1rem;
+  padding: .5rem;
+  border: 1px solid #55515e;
+  border-radius: 12px;
+  background: #211f28;
+}
+.philo-shortcut-links, .philo-jump { display: flex; gap: .35rem; min-width: 0; }
+.philo-jump { flex: 1 1 220px; max-width: 360px; }
+.philo-shortcuts button, .philo-jump select {
+  min-height: 44px;
+  padding: .45rem .65rem;
+  border: 1px solid #77717f;
+  border-radius: 7px;
+  background: #302e38;
+  color: #fff;
+  font: inherit;
+}
+.philo-shortcuts button { cursor: pointer; }
+.philo-shortcuts button:hover { border-color: #c8f28f; }
+.philo-jump select { width: 100%; min-width: 0; }
+.philo-jump select:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+#phi-final-module h2[tabindex], .philo-study-card h3[tabindex] { scroll-margin-top: 200px; }
+@media (max-width: 650px) {
+  .philo-shortcuts { top: 65px; }
+}
+@media (max-width: 420px) {
+  .philo-shortcut-links { flex-wrap: wrap; width: 100%; }
+  .philo-shortcuts button { padding-inline: .45rem; font-size: .875rem; }
+}

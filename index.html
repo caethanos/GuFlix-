@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#141414">
   <meta name="description" content="Estude idiomas, Geografia e Filosofia com trilhas interativas e atividades de memorização.">
   <title>Guflix — Trilhas de estudo</title>
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
   <header class="topbar">
@@ -53,10 +53,21 @@
           <span class="unit-count">29 questões</span>
         </div>
         <p class="philo-intro">As respostas de referência ficam recolhidas para evitar spoilers. Nas questões discursivas, escreva com suas palavras e use a avaliação como orientação, não como nota automática.</p>
+        <nav class="philo-shortcuts" aria-label="Atalhos de Filosofia">
+          <div class="philo-shortcut-links">
+            <button type="button" data-philo-target="phi-questao-1">Questões</button>
+            <button type="button" data-philo-target="phi-review-heading">Revisão</button>
+            <button type="button" data-philo-target="phi-quiz-heading">Questionário</button>
+          </div>
+          <form class="philo-jump">
+            <select aria-label="Escolher questão" required><option value="">Escolher questão</option></select>
+            <button type="submit">Ir</button>
+          </form>
+        </nav>
         <div id="phi-final-cards" class="philo-study-grid"></div>
-        <div class="section-heading"><div><p class="eyebrow">REVISÃO GERAL</p><h2>Revise antes da avaliação</h2><p>Retome os conceitos que conectam as questões.</p></div></div>
+        <div class="section-heading"><div><p class="eyebrow">REVISÃO GERAL</p><h2 id="phi-review-heading" tabindex="-1">Revise antes da avaliação</h2><p>Retome os conceitos que conectam as questões.</p></div></div>
         <div id="phi-final-review" class="philo-review-wrap"></div>
-        <div class="section-heading"><div><p class="eyebrow">AVALIAÇÃO FINAL</p><h2>Questionário completo</h2><p>Responda às 29 questões sem consultar as explicações.</p></div></div>
+        <div class="section-heading"><div><p class="eyebrow">AVALIAÇÃO FINAL</p><h2 id="phi-quiz-heading" tabindex="-1">Questionário completo</h2><p>Responda às 29 questões sem consultar as explicações.</p></div></div>
         <div id="phi-final-questions" class="philo-final-wrap"></div>
       </section>
       <p id="study-storage" class="memory-error" hidden>O navegador não permitiu salvar. Mantenha esta página aberta para preservar a sessão.</p>
@@ -174,6 +185,6 @@
   <script src="memoria.js"></script>
   <script src="estudo-conteudo.js"></script>
   <script src="estudo.js"></script>
-  <script src="filosofia.js?v=2"></script>
+  <script src="filosofia.js?v=3"></script>
 </body>
 </html>

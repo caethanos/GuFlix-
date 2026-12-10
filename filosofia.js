@@ -44,10 +44,19 @@
   }
   const icons = ['🕵️','🏫','🍕','🍦','🌱','🧮','🦸','🛤️','🎚️','📏','🌤️','⏳','🛍️','🧘','🌌','🐕','🌊','🚦','🕊️','🧭','📐','👀','❤️','💞','🤝','📚','👫','🎁','🧂'];
   const keywords = {9:['coragem','covardia','imprudencia'],22:['sensacao','estimulos','emocao','reacao','sentimento'],24:['agape','philia','eros','amizade','romantico'],25:['amizade','prejudicar','justica','respeito'],28:['agradavel','util','bom','prazer','objetivo'],29:['experiencias','convivencia','tempo','confianca']};
-  function evaluate(n, value) {
+  function shuffledOptions(options) {
+    const shuffled = [...options];
+    for (let index = shuffled.length - 1; index > 0; index--) {
+      const other = Math.floor(Math.random() * (index + 1));
+      [shuffled[index], shuffled[other]] = [shuffled[other], shuffled[index]];
+    }
+    return shuffled;
+  }
+  function evaluate(n, value, feedback) {
     const text = norm(value), terms = keywords[n] || [], hits = terms.filter(k => text.includes(norm(k)));
     const ok = text.length >= 35 && (terms.length ? hits.length >= Math.min(2,terms.length) : text.length >= 55);
-    return !text ? 'Escreva uma resposta antes de avaliar.' : ok
+    feedback.classList.toggle('is-good', ok);
+    feedback.textContent = !text ? 'Escreva uma resposta antes de avaliar.' : ok
       ? 'Sua resposta inclui ideias-chave. Confira se explicou o conceito com suas palavras e deu uma justificativa. Esta é uma pista automática, não uma correção completa do significado.'
       : 'Ainda faltam ideias importantes. Releia a analogia e tente explicar com suas palavras, incluindo os conceitos principais e um exemplo.';
   }
@@ -56,14 +65,18 @@
     items.forEach(q => {
       const [n,title,lesson,analogy,prompt,options,answer,explanation] = q;
       const card = el('article','philo-study-card');
-      const head = el('div','philo-card-head'); head.append(el('span','philo-number','QUESTÃO '+n),el('h3','',title)); card.append(head);
+      const heading = el('h3', '', title);
+      heading.id = 'phi-questao-' + n;
+      heading.tabIndex = -1;
+      const head = el('div','philo-card-head'); head.append(el('span','philo-number','QUESTÃO '+n),heading); card.append(head);
       card.append(el('p','philo-explanation',lesson));
       const tip = el('aside','philo-analogy'); tip.append(el('strong','','💡 DICA PARA LEMBRAR'),el('p','',analogy)); card.append(tip);
       const fig = el('figure','philo-visual'); fig.append(visual(n,title,icons[n-1]),el('figcaption','', 'Imagem-conceito para ajudar a lembrar da questão '+n+'.')); card.append(fig);
       const quiz = el('div','philo-quick-check philo-visual-quiz'); quiz.append(el('strong','','🎯 DESAFIO VISUAL'),el('p','philo-prompt',prompt));
       const result = el('p','philo-result');
+      result.setAttribute('role', 'status');
       if (options.length) {
-        options.forEach((option,i) => {
+        shuffledOptions(options).forEach((option) => {
           const label = el('label','philo-option'), input = el('input'); input.type='radio'; input.name='visual-'+n; input.value=option;
           label.append(input,document.createTextNode(option)); quiz.append(label);
         });
@@ -79,7 +92,7 @@
       } else {
         const area = el('textarea','philo-writing'); area.rows=3; area.placeholder='Escreva com suas palavras...'; area.value=state['draft-'+n] || '';
         const btn = el('button','philo-eval-btn','Avaliar minha resposta'); btn.type='button';
-        btn.onclick = () => { state['draft-'+n]=area.value; save(); result.textContent=evaluate(n,area.value); result.classList.toggle('is-good',area.value.trim().length>=35); };
+        btn.onclick = () => { state['draft-'+n]=area.value; save(); evaluate(n, area.value, result); };
         quiz.append(area,btn);
       }
       quiz.append(result); card.append(quiz);
@@ -107,15 +120,21 @@
       const [n,title,, ,prompt,options,answer]=q;
       const box=el('fieldset','philo-final-item');box.append(el('legend','', 'Questão '+n+' — '+title),el('p','',prompt));
       if(options.length){
-        options.forEach(option=>{const label=el('label','philo-option'),input=el('input');input.type='radio';input.name='final-'+n;input.value=option;label.append(input,document.createTextNode(option));box.append(label);});
+        shuffledOptions(options).forEach(option=>{const label=el('label','philo-option'),input=el('input');input.type='radio';input.name='final-'+n;input.value=option;label.append(input,document.createTextNode(option));box.append(label);});
       }else{
         const area=el('textarea','philo-writing');area.rows=3;area.placeholder='Escreva sua resposta...';area.name='final-'+n;box.append(area);
-        const feedback=el('p','philo-result');const btn=el('button','philo-eval-btn','Avaliar resposta escrita');btn.type='button';btn.onclick=()=>{feedback.textContent=evaluate(n,area.value);feedback.classList.toggle('is-good',area.value.trim().length>=35);};box.append(btn,feedback);
+        const feedback = el('p', 'philo-result');
+        feedback.setAttribute('role', 'status');
+        const btn = el('button', 'philo-eval-btn', 'Avaliar resposta escrita');
+        btn.type = 'button';
+        btn.onclick = () => evaluate(n, area.value, feedback);
+        box.append(btn, feedback);
       }
       host.append(box);
     });
     const submit=el('button','philo-submit','Corrigir questionário objetivo');submit.type='button';
     const score=el('div','philo-score');
+    score.setAttribute('role', 'status');
     submit.onclick=()=>{
       let total=0,correct=0,blank=0;
       items.forEach(q=>{const [n,,,,,options,answer]=q;if(!options.length)return;total++;const chosen=host.querySelector('input[name="final-'+n+'"]:checked');if(!chosen)blank++;else if(norm(chosen.value)===norm(answer))correct++;});
@@ -123,5 +142,27 @@
     };
     host.append(submit,score);
   }
-  render(); review(); finalQuiz();
+  function setupShortcuts() {
+    const nav = document.querySelector('.philo-shortcuts');
+    const form = nav.querySelector('form');
+    const select = form.querySelector('select');
+    const jumpTo = (id) => {
+      const heading = document.getElementById(id);
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView({ behavior: 'instant' });
+    };
+    items.forEach(([number, title]) => {
+      const option = el('option', '', number + ' — ' + title);
+      option.value = 'phi-questao-' + number;
+      select.append(option);
+    });
+    nav.querySelectorAll('[data-philo-target]').forEach(button => {
+      button.onclick = () => jumpTo(button.dataset.philoTarget);
+    });
+    form.onsubmit = (event) => {
+      event.preventDefault();
+      jumpTo(select.value);
+    };
+  }
+  render(); review(); finalQuiz(); setupShortcuts();
 })();
