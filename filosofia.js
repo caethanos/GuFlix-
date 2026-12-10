@@ -116,13 +116,46 @@
   function finalQuiz() {
     const host=document.getElementById('phi-final-questions'); if(!host)return;
     host.replaceChildren();
+    const storageNotice = el('p', 'philo-storage-note');
+    storageNotice.hidden = true;
+    const showStorageError = message => {
+      storageNotice.hidden = false;
+      storageNotice.textContent = message;
+    };
+    storageNotice.setAttribute('role', 'status');
+    host.before(storageNotice);
     items.forEach(q=>{
-      const [n,title,, ,prompt,options,answer]=q;
+      const [n,title,, ,prompt,options]=q;
+      const fieldName = 'final-' + n;
+      const storageKey = key + ':' + fieldName;
+      let saved = '';
+      try { saved = localStorage.getItem(storageKey) ?? ''; }
+      catch { showStorageError('O navegador bloqueou o acesso às respostas salvas.'); }
+      const saveAnswer = (value) => {
+        try { localStorage.setItem(storageKey, value); }
+        catch { showStorageError('Não foi possível salvar esta resposta neste navegador.'); }
+      };
       const box=el('fieldset','philo-final-item');box.append(el('legend','', 'Questão '+n+' — '+title),el('p','',prompt));
       if(options.length){
-        shuffledOptions(options).forEach(option=>{const label=el('label','philo-option'),input=el('input');input.type='radio';input.name='final-'+n;input.value=option;label.append(input,document.createTextNode(option));box.append(label);});
+        shuffledOptions(options).forEach(option => {
+          const label = el('label', 'philo-option');
+          const input = el('input');
+          input.type = 'radio';
+          input.name = fieldName;
+          input.value = option;
+          input.checked = saved === option;
+          input.addEventListener('change', () => saveAnswer(input.value));
+          label.append(input, document.createTextNode(option));
+          box.append(label);
+        });
       }else{
-        const area=el('textarea','philo-writing');area.rows=3;area.placeholder='Escreva sua resposta...';area.name='final-'+n;box.append(area);
+        const area = el('textarea', 'philo-writing');
+        area.rows = 3;
+        area.placeholder = 'Escreva sua resposta...';
+        area.name = fieldName;
+        area.value = saved;
+        area.addEventListener('input', () => saveAnswer(area.value));
+        box.append(area);
         const feedback = el('p', 'philo-result');
         feedback.setAttribute('role', 'status');
         const btn = el('button', 'philo-eval-btn', 'Avaliar resposta escrita');
