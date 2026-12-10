@@ -60,6 +60,16 @@
     byId('estudo').hidden = area === 'extras';
     byId('legacy-xp').hidden = area !== 'extras';
     byId('study-stars').hidden = area === 'extras';
+    const philosophyModule = byId('phi-final-module');
+    if (philosophyModule) philosophyModule.hidden = area !== 'phi';
+    if (area === 'phi') {
+      byId('study-map').hidden = true;
+      byId('study-player').hidden = true;
+      byId('study-agenda').hidden = true;
+      byId('study-title').textContent = 'Filosofia';
+      byId('study-intro').textContent = '29 questões em pequenas etapas: entenda, visualize, responda e revise.';
+      return;
+    }
     if (track) renderMap();
   }
 
@@ -70,6 +80,9 @@
   }
 
   function renderMap() {
+    byId('study-map').hidden = false;
+    byId('study-agenda').hidden = false;
+    byId('study-player').hidden = true;
     renderStars();
     byId('study-title').textContent = area === 'geo' ? 'Geografia' : 'Filosofia';
     byId('study-intro').textContent = area === 'geo'
