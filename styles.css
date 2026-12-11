@@ -306,3 +306,6 @@
 .philo-resume p { margin: .5rem 0 0; }
 .philo-resume p:empty { margin: 0; }
 .philo-final-item legend:focus { outline: 2px solid #c8f28f; outline-offset: 2px; }
+
+/* Keep browser scroll anchoring from moving a question after an explicit jump. */
+html:has(#phi-final-module:not([hidden])) { overflow-anchor: none; }

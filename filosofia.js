@@ -174,6 +174,7 @@
     resume.onclick = async () => {
       // Wait for text above the quiz to settle before measuring the destination.
       await document.fonts.ready;
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
       const unanswered = Array.from(host.querySelectorAll('.philo-final-item')).find(box => {
         const writing = box.querySelector('textarea');
         return writing ? !writing.value.trim() : !box.querySelector('input:checked');
@@ -182,11 +183,17 @@
       if (unanswered) {
         const legend = unanswered.querySelector('legend');
         const stickyTop = parseFloat(getComputedStyle(shortcuts).top);
-        const clearance = stickyTop + shortcuts.getBoundingClientRect().height + 16;
+        const clearance = stickyTop + shortcuts.getBoundingClientRect().height + 24;
         legend.focus({ preventScroll: true });
-        window.scrollTo({
+        const positionTitle = () => window.scrollTo({
           top: window.scrollY + legend.getBoundingClientRect().top - clearance,
           behavior: 'instant',
+        });
+        positionTitle();
+        requestAnimationFrame(() => {
+          if (document.activeElement === legend && legend.getBoundingClientRect().top < clearance - 1) {
+            positionTitle();
+          }
         });
       }
     };
