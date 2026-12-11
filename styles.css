@@ -212,7 +212,7 @@
   border-left:4px solid #e4b76c;
 }
 .philo-visual { margin:1rem 0; padding:.5rem; background:#1b1b22; border:1px solid #494650; border-radius:14px; }
-.philo-visual img { display:block; width:100%; max-height:300px; object-fit:contain; }
+.philo-visual img { display:block; width:100%; height:auto; max-height:300px; object-fit:contain; }
 .philo-quick-check { margin-top:1.2rem; padding:1.1rem; border:1px solid #55515e; border-radius:14px; background:#1c1c23; }
 .philo-prompt { margin:.2rem 0 1rem; color:#fff; font-size:clamp(1.15rem,2vw,1.4rem); font-weight:750; line-height:1.55; }
 .philo-option {
@@ -305,5 +305,4 @@
 .philo-resume { margin-bottom: 1rem; }
 .philo-resume p { margin: .5rem 0 0; }
 .philo-resume p:empty { margin: 0; }
-.philo-final-item { scroll-margin-top: 200px; }
 .philo-final-item legend:focus { outline: 2px solid #c8f28f; outline-offset: 2px; }

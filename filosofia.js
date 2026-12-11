@@ -40,7 +40,7 @@
   const el = (tag, cls, value) => { const n = document.createElement(tag); if (cls) n.className = cls; if (value !== undefined) n.textContent = value; return n; };
   function visual(n, title, icon) {
     const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#45323b"/><stop offset="1" stop-color="#202d39"/></linearGradient></defs><rect width="720" height="230" rx="20" fill="url(#bg)"/><circle cx="115" cy="115" r="76" fill="#f0bd8d" opacity=".17"/><text x="115" y="143" text-anchor="middle" font-size="78">'+icon+'</text><text x="220" y="76" fill="#f0bd8d" font-family="Arial" font-size="16" font-weight="700">PISTA VISUAL · QUESTÃO '+n+'</text><text x="220" y="119" fill="#fff" font-family="Arial" font-size="25" font-weight="700">'+title.replace(/[&<>]/g,'')+'</text><text x="220" y="162" fill="#ddd" font-family="Arial" font-size="16">Observe · pense · escolha</text><path d="M220 184h430" stroke="#fff" stroke-opacity=".25" stroke-width="2"/></svg>';
-    const img = el('img','philo-visual-image'); img.alt = 'Ilustração simbólica: ' + title; img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg); return img;
+    const img = el('img','philo-visual-image'); img.width = 720; img.height = 230; img.alt = 'Ilustração simbólica: ' + title; img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg); return img;
   }
   const icons = ['🕵️','🏫','🍕','🍦','🌱','🧮','🦸','🛤️','🎚️','📏','🌤️','⏳','🛍️','🧘','🌌','🐕','🌊','🚦','🕊️','🧭','📐','👀','❤️','💞','🤝','📚','👫','🎁','🧂'];
   const keywords = {9:['coragem','covardia','imprudencia'],22:['sensacao','estimulos','emocao','reacao','sentimento'],24:['agape','philia','eros','amizade','romantico'],25:['amizade','prejudicar','justica','respeito'],28:['agradavel','util','bom','prazer','objetivo'],29:['experiencias','convivencia','tempo','confianca']};
@@ -170,15 +170,24 @@
     });
     const resume = document.getElementById('phi-continue-quiz');
     const resumeStatus = document.getElementById('phi-continue-status');
-    resume.onclick = () => {
+    const shortcuts = document.querySelector('.philo-shortcuts');
+    resume.onclick = async () => {
+      // Wait for text above the quiz to settle before measuring the destination.
+      await document.fonts.ready;
       const unanswered = Array.from(host.querySelectorAll('.philo-final-item')).find(box => {
         const writing = box.querySelector('textarea');
         return writing ? !writing.value.trim() : !box.querySelector('input:checked');
       });
       resumeStatus.textContent = unanswered ? '' : 'Você já respondeu às 29 questões.';
       if (unanswered) {
-        unanswered.querySelector('legend').focus({ preventScroll: true });
-        unanswered.scrollIntoView({ behavior: 'instant' });
+        const legend = unanswered.querySelector('legend');
+        const stickyTop = parseFloat(getComputedStyle(shortcuts).top);
+        const clearance = stickyTop + shortcuts.getBoundingClientRect().height + 16;
+        legend.focus({ preventScroll: true });
+        window.scrollTo({
+          top: window.scrollY + legend.getBoundingClientRect().top - clearance,
+          behavior: 'instant',
+        });
       }
     };
     const submit=el('button','philo-submit','Corrigir questionário objetivo');submit.type='button';
