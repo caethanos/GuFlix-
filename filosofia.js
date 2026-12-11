@@ -135,7 +135,10 @@
         try { localStorage.setItem(storageKey, value); }
         catch { showStorageError('Não foi possível salvar esta resposta neste navegador.'); }
       };
-      const box=el('fieldset','philo-final-item');box.append(el('legend','', 'Questão '+n+' — '+title),el('p','',prompt));
+      const box = el('fieldset', 'philo-final-item');
+      const legend = el('legend', '', 'Questão '+n+' — '+title);
+      legend.tabIndex = -1;
+      box.append(legend, el('p', '', prompt));
       if(options.length){
         shuffledOptions(options).forEach(option => {
           const label = el('label', 'philo-option');
@@ -165,6 +168,19 @@
       }
       host.append(box);
     });
+    const resume = document.getElementById('phi-continue-quiz');
+    const resumeStatus = document.getElementById('phi-continue-status');
+    resume.onclick = () => {
+      const unanswered = Array.from(host.querySelectorAll('.philo-final-item')).find(box => {
+        const writing = box.querySelector('textarea');
+        return writing ? !writing.value.trim() : !box.querySelector('input:checked');
+      });
+      resumeStatus.textContent = unanswered ? '' : 'Você já respondeu às 29 questões.';
+      if (unanswered) {
+        unanswered.querySelector('legend').focus({ preventScroll: true });
+        unanswered.scrollIntoView({ behavior: 'instant' });
+      }
+    };
     const submit=el('button','philo-submit','Corrigir questionário objetivo');submit.type='button';
     const score=el('div','philo-score');
     score.setAttribute('role', 'status');

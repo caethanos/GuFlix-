@@ -301,3 +301,9 @@
   .philo-shortcut-links { flex-wrap: wrap; width: 100%; }
   .philo-shortcuts button { padding-inline: .45rem; font-size: .875rem; }
 }
+
+.philo-resume { margin-bottom: 1rem; }
+.philo-resume p { margin: .5rem 0 0; }
+.philo-resume p:empty { margin: 0; }
+.philo-final-item { scroll-margin-top: 200px; }
+.philo-final-item legend:focus { outline: 2px solid #c8f28f; outline-offset: 2px; }

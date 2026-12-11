@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#141414">
   <meta name="description" content="Estude idiomas, Geografia e Filosofia com trilhas interativas e atividades de memorização.">
   <title>Guflix — Trilhas de estudo</title>
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <header class="topbar">
@@ -53,6 +53,10 @@
           <span class="unit-count">29 questões</span>
         </div>
         <p class="philo-intro">As respostas de referência ficam recolhidas para evitar spoilers. Nas questões discursivas, escreva com suas palavras e use a avaliação como orientação, não como nota automática.</p>
+        <div class="philo-resume">
+          <button id="phi-continue-quiz" class="philo-eval-btn" type="button">Continuar questionário</button>
+          <p id="phi-continue-status" role="status"></p>
+        </div>
         <nav class="philo-shortcuts" aria-label="Atalhos de Filosofia">
           <div class="philo-shortcut-links">
             <button type="button" data-philo-target="phi-questao-1">Questões</button>
@@ -185,6 +189,6 @@
   <script src="memoria.js"></script>
   <script src="estudo-conteudo.js"></script>
   <script src="estudo.js"></script>
-  <script src="filosofia.js?v=4"></script>
+  <script src="filosofia.js?v=5"></script>
 </body>
 </html>
